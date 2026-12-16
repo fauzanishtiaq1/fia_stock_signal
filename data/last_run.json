@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-12T21:00:53.169470+00:00",
+  "run_at_utc": "2026-12-16T01:31:17.872964+00:00",
   "steps": {
     "setup": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "restore": {
       "ok": true,
-      "rows": 624516,
+      "rows": 625036,
       "detail": "8 tables restored"
     },
     "universe": {
@@ -18,23 +18,23 @@
     },
     "events": {
       "ok": true,
-      "rows": 236,
+      "rows": 300,
       "detail": "8-K + SCHEDULE 13D filings"
     },
     "macro": {
       "ok": true,
-      "rows": 9293,
+      "rows": 9299,
       "detail": "5 series since 2015-01-01"
     },
     "prices": {
       "ok": true,
       "rows": 6325,
-      "detail": "515 symbols since 2025-11-07, 492 errors"
+      "detail": "515 symbols since 2025-11-11, 492 errors"
     },
     "news": {
       "ok": true,
-      "rows": 1250,
-      "detail": "25 symbols"
+      "rows": 1200,
+      "detail": "25 symbols, 1 errors"
     },
     "social": {
       "ok": true,
@@ -58,8 +58,8 @@
     },
     "persist": {
       "ok": true,
-      "rows": 625036,
-      "detail": "8 tables exported (625036 rows)"
+      "rows": 625929,
+      "detail": "8 tables exported (625929 rows)"
     }
   }
 }
