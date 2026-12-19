@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-18T11:35:18.223556+00:00",
+  "run_at_utc": "2026-12-19T10:59:43.360725+00:00",
   "steps": {
     "setup": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "restore": {
       "ok": true,
-      "rows": 627052,
+      "rows": 627788,
       "detail": "8 tables restored"
     },
     "universe": {
@@ -23,13 +23,13 @@
     },
     "macro": {
       "ok": true,
-      "rows": 9305,
+      "rows": 9308,
       "detail": "5 series since 2015-01-01"
     },
     "prices": {
       "ok": true,
       "rows": 6325,
-      "detail": "515 symbols since 2025-11-13, 492 errors"
+      "detail": "515 symbols since 2025-11-14, 492 errors"
     },
     "news": {
       "ok": true,
@@ -58,8 +58,8 @@
     },
     "persist": {
       "ok": true,
-      "rows": 627788,
-      "detail": "8 tables exported (627788 rows)"
+      "rows": 628453,
+      "detail": "8 tables exported (628453 rows)"
     }
   }
 }
